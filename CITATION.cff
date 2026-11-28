@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite the associated manuscript."
+title: "Functional Interaction Calculus: Research Data and Code"
+authors:
+  - family-names: Babu
+    given-names: Tasruzzaman
+repository-code: "https://github.com/mba068/Functional-Interaction-Calculus"
+type: software
