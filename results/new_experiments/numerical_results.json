@@ -1,0 +1,74 @@
+{
+  "word": {
+    "cases": 1000,
+    "violations": 0,
+    "max_error_ratio": 0.5172406613317572,
+    "median_bound_ratio": 0.461504301275218,
+    "median_commutator": 0.6240781642638784
+  },
+  "balance": [
+    {
+      "p": 0.5,
+      "accuracy": 0.5,
+      "ce": 0.6931471805599453,
+      "improvement": 0.0,
+      "lower_order_logit": 0.0
+    },
+    {
+      "p": 0.55,
+      "accuracy": 0.55,
+      "ce": 0.6881388137135884,
+      "improvement": 0.00500836684635686,
+      "lower_order_logit": 0.2006706954621514
+    },
+    {
+      "p": 0.6,
+      "accuracy": 0.6,
+      "ce": 0.6730116670092565,
+      "improvement": 0.020135513550688766,
+      "lower_order_logit": 0.4054651081081642
+    },
+    {
+      "p": 0.7,
+      "accuracy": 0.7,
+      "ce": 0.6108643020548935,
+      "improvement": 0.08228287850505178,
+      "lower_order_logit": 0.8472978603872034
+    },
+    {
+      "p": 0.8,
+      "accuracy": 0.8,
+      "ce": 0.5004024235381879,
+      "improvement": 0.19274475702175742,
+      "lower_order_logit": 1.3862943611198908
+    },
+    {
+      "p": 0.9,
+      "accuracy": 0.9,
+      "ce": 0.3250829733914482,
+      "improvement": 0.3680642071684971,
+      "lower_order_logit": 2.1972245773362196
+    }
+  ],
+  "sequential": {
+    "r": 0.2,
+    "q": 0.75,
+    "delta": 0.05,
+    "beta": 0.1,
+    "lower_bound": 90.82518229878893,
+    "results": [
+      {
+        "alternative": false,
+        "mean_n": 83.9887,
+        "certification": 0.0405,
+        "unfinished": 0
+      },
+      {
+        "alternative": true,
+        "mean_n": 106.0381,
+        "certification": 0.9269,
+        "unfinished": 0
+      }
+    ]
+  }
+}

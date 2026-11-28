@@ -1,0 +1,6 @@
+{
+  "trials": 5000,
+  "min_slack": 1.0969781116346503e-05,
+  "equality_checks": 505,
+  "max_equality_error": 1.3322676295501878e-15
+}
